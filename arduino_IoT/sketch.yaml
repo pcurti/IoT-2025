@@ -1,0 +1,2 @@
+default_fqbn: arduino:avr:ric
+default_port: /dev/ttyUSB0
