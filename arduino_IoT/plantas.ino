@@ -14,10 +14,10 @@
 #define alpha_meat_h 0.1
 #define alpha_veggie_t 0.1
 #define alpha_veggie_h 0.1
-#define MEAT_T_PIN AI0
-#define MEAT_H_PIN AI1
-#define VEGGIE_T_PIN AI2
-#define VEGGIE_H_PIN AI3
+#define VAR_TEMP AI0
+#define VAR_LUX AI1
+#define VAR_PH AI2
+#define VAR_DO AI3
 #define Vin_FACTOR 10400 / 2200
 #define V_REF 2.56
 #define ADC_RES 1023.0
